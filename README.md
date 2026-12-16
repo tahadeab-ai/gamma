@@ -1,5 +1,11 @@
 # gamma
 
+[Repository license: Apache-2.0](LICENSE)
+[![Notebook structure checks](https://github.com/tahadeab-ai/gamma/actions/workflows/pr-validation.yml/badge.svg)](https://github.com/tahadeab-ai/gamma/actions/workflows/pr-validation.yml)
+
+[Jupyter notebook](docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers.ipynb) ·
+[Sentence Transformers](docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers.ipynb)
+
 This repository is a learning and reference copy of the Google Gemma Cookbook tutorial on fine-tuning EmbeddingGemma 2 with Sentence Transformers. The example uses a small synthetic dataset to compare semantic retrieval before and after fine-tuning.
 
 - [Notebook in this repository](docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers.ipynb)
