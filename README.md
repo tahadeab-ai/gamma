@@ -14,3 +14,23 @@ This repository is a learning and reference copy of the Google Gemma Cookbook tu
 The notebook credits Google LLC and includes an [Apache License 2.0 notice](https://www.apache.org/licenses/LICENSE-2.0).
 
 The notebook was reviewed without executing it. Running the training example may require cloud compute. You can browse the example on GitHub without running any cells or using the optional Hugging Face login and model upload steps.
+
+## Notebook Output Stripping (`nbstripout`)
+
+To prevent accidentally committing notebook outputs or sensitive tokens, strip cell outputs before committing using [`nbstripout`](https://github.com/kynan/nbstripout):
+
+### Using `pre-commit` (recommended)
+
+```bash
+pip install pre-commit
+pre-commit install
+```
+
+This repo includes a `.pre-commit-config.yaml` that runs `nbstripout` automatically on staged `.ipynb` files.
+
+### Using `nbstripout` as a Git filter
+
+```bash
+pip install nbstripout
+nbstripout --install
+```
